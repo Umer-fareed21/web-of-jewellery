@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body{
+    background-color: #999999;
+}
+
+.lo{
+    height: 75px;
+    margin-top: 12px;   
+    margin-left: 50px; 
+}
+
+.logo{
+    height: 92px;
+    width: cover;
+    background-color: rgb(1, 5, 26);
+    background-size: cover;
+}
+
+.log{
+    display: inline-block;
+}
+
+.lg{
+    text-decoration: none;
+    color: #deb64b;
+    position: relative;
+    left: -10px;
+}
+
+.menu-1{
+    margin-left: 500px;
+    position: absolute;
+    margin-top: -65px;
+}
+
+.menu .me{
+    display: inline-block;
+    margin-right: 20px;
+    width: 115px;
+    text-align: center;
+    padding: 10px;
+    
+}
+
+.me .icon{
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 1s;
+}
+
+.menu .me :hover{
+   background-color: #deb64b;
+}
+
+.a-1{
+    text-decoration: none;
+    color: white;
+    background: none;
+    padding: 5px 4px 5px 4px;
+    font-size: 16px;
+    border: none;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.txt{
+    background-image: linear-gradient(rgba(4,9,30,0.5), rgba(4,9,30,0.5)), url(pxfuel.jpg);
+    background-size: cover;
+    height: 769px;
+    margin-top: 0px;
+}
+
+.h1-1{
+    color: #deb64b;
+    font-size: 70px;
+    text-align: center;
+    position: absolute;
+    right: 330px;
+    top: 150px;
+}
+
+.txt p{
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    position: relative;
+    top: 160px;
+}
+
+.btn-1{
+    text-align: center;
+    margin-top: 400px;
+}
+
+.btn-1 button{
+    padding: 10px 30px 10px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 15px;
+    transition: 1s;
+    color: #deb64b;
+    background: transparent;
+}
+
+.aaa-a{
+    padding: 10px 0px 10px 0px;
+    border-radius: 15px;
+    border: 1.5px solid #e7cd78;
+    transition: 1s;
+}
+
+.aaa-a :hover{
+    background-color: #deb64b;
+    color: white;
+}
+
+.main{
+    margin-top: 150px;
+    margin-bottom: 250px;
+    position: relative;
+    margin-left: 8px;
+}
+
+.main h1{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 50px;
+    color: rgb(1, 5, 26);
+    cursor: pointer;
+}
+
+.main .img-3 a img{
+    margin-bottom: -20px;
+}
+
+.img-1{  
+    height: 350px;
+    width: 350px;
+    background-color: white;
+    margin-top: 50px;
+    margin-left: 50px;
+    display: inline-block; 
+    transition: .5s;
+    transition-timing-function: ease-in-out ;
+    border-radius: 30px;
+    
+}
+
+.img-1:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 19px 5px rgba(0, 0, 0, 0.5);
+    border-radius: 20rem;
+}
+
+.img-1 img{
+    width: 230px;
+    height: 230px;
+    margin-top: 50px;
+    margin-left: 60px;
+}
+
+.img-1 p{
+    text-align: center;
+    font-size: 30px;
+    color: rgb(1, 5, 26);
+    margin-top: 20px;
+}
+
+.img-2{  
+    height: 350px;
+    width: 350px;
+    background-color: white;
+    margin-top: 50px;
+    margin-left: 50px;
+    display: inline-block;
+    transition: .5s;
+    transition-timing-function: ease-in-out ;
+    border-radius: 30px;
+}
+
+.img-2:hover{
+transform: scale(1.1);
+box-shadow: 0px 0px 19px 5px rgba(0, 0, 0, 0.5);
+border-radius: 20rem;
+}
+
+.img-2 img{
+    width: 230px;
+    height: 230px;
+    margin-top: 50px;
+    margin-left: 60px;
+}
+
+.img-2 p{
+    text-align: center;
+    font-size: 30px;
+    color: rgb(1, 5, 26);
+    margin-top: 20px;
+}
+
+.img-3{  
+    height: 350px;
+    width: 350px;
+    background-color: white;
+    margin-left: 50px;
+    margin-top: 50px;
+    display: inline-block;
+    position: absolute;
+    transition: .5s;
+    transition-timing-function: ease-in-out ;   
+    border-radius: 30px;
+}
+
+.img-3:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 19px 5px rgba(0, 0, 0, 0.5);
+    border-radius: 20rem;
+}
+
+.img-3 img{
+    width: 230px;
+    height: 230px;
+    margin-top: 50px;
+    margin-left: 60px;
+}
+
+.img-3 p{
+    text-align: center;
+    font-size: 30px;
+    color: rgb(1, 5, 26);
+    margin-top: 20px;
+}
+
+.footer{
+    width: cover;
+    height: 150px;
+    background-color: grey;
+    margin-top: 50px;
+    position: fixed absolute;
+}
+
+.footer h3{
+    color: rgb(1, 5, 26);
+    text-align: center;
+    padding: 20px;
+}
+
+.footer p{
+    color: white;
+    text-align: center;
+    padding: 0 40px;
+}

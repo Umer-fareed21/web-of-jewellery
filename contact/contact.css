@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #999999;
+}
+
+.lo{
+    height: 75px;
+    margin-left: 50px;
+    margin-top: 12px;
+    
+}
+
+.logo{
+    height: 92px;
+    background-color: rgb(1, 5, 26);
+}
+
+.menu-1{
+    margin-left: 500px;
+    margin-top: -65px;
+}
+
+.menu .me{
+    display: inline-block;
+    margin-right: 20px;
+    width: 115px;
+    text-align: center;
+    padding: 10px;
+    
+}
+
+.me .icon{
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    padding: 10px;
+    transition: 1s;
+    border-radius: 8px;
+}
+
+.menu .me :hover{
+    background-color: #deb64b;
+}
+
+.container{
+    height: 300px;
+    background-color: grey;
+}
+
+.container .icon1{
+    display: inline-block;
+    position: relative;
+    margin-left: 230px;
+    top: 80px;
+    font-size: 60px;
+    background-color:  white;
+    color: rgb(48, 153, 214);
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    border: 3px solid rgb(48, 153, 214);
+}
+
+.container .icon2{
+    display: inline-block;
+    position: relative;
+    margin-left: 260px;
+    top: 80px;
+    font-size: 60px;
+    background-color:  white;
+    color: #141A46;
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    border: 3px solid #141A46;
+}
+
+.fa-solid{
+    position: relative;
+    left: 7%;
+    top: 2%;
+}
+
+.container .icon3{
+    display: inline-block;
+    position: relative;
+    margin-left: 260px;
+    top: 80px;
+    font-size: 60px;
+    color: white;
+    background-color: #25D366;
+    border-radius: 50%;
+    height: 90px;
+    width: 90px;
+    border: 3px solid white;
+}
+
+.fa-brands{
+    position: relative;
+    left: 9%;
+}
+
+.btn-1{
+    position: relative;
+    top: 110px;
+    margin-left: 218px;
+    width: 130px;
+    height: 40px;
+    background-color: white;
+    border:2px solid #deb64b;
+    border-radius: 30px; 
+    transition: 0.5s;       
+}
+
+.btn-1:hover{
+    border: 2px solid white;
+    background-color: #deb64b;
+    border-radius: 30px;
+    color: white;
+    width: 130px;
+    height: 40px;
+}
+
+.btn-1 a{
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #deb64b;
+    transition: 0.5s;
+}
+
+.btn-1 a:hover{
+    color: white;
+}
+
+.btn-2{
+    position: relative;
+    top: 110px;
+    margin-left: 222px;
+    width: 130px;
+    height: 40px;
+    background-color: white;
+    border:2px solid #deb64b;
+    border-radius: 30px; 
+    transition: 0.5s;       
+}
+
+.btn-2:hover{
+    border: 2px solid white;
+    background-color: #deb64b;
+    border-radius: 30px;
+    color: white;
+    width: 130px;
+    height: 40px;
+}
+
+.btn-2 a{
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #deb64b;
+    transition: 0.5s;
+}
+
+.btn-2 a:hover{
+    color: white;
+}
+
+.btn-3{
+    position: relative;
+    top: 110px;
+    margin-left: 225px;
+    width: 130px;
+    height: 40px;
+    background-color: white;
+    border:2px solid #deb64b;
+    border-radius: 30px; 
+    transition: 0.5s;       
+}
+
+.btn-3:hover{
+    border: 2px solid white;
+    background-color: #deb64b;
+    border-radius: 30px;
+    color: white;
+    width: 130px;
+    height: 40px;
+}
+
+.btn-3 a{
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #deb64b;
+    transition: 0.5s;
+}
+
+.btn-3 a:hover{
+    color: white;
+}

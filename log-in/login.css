@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #999999;
+}
+
+/* <!-- NavBar --> */
+
+.lo{
+    height: 75px;
+    margin-left: 50px;
+    margin-top: 12px;
+    
+}
+
+.logo{
+    height: 92px;
+    background-color: rgb(1, 5, 26);
+}
+
+.menu-1{
+    margin-left: 500px;
+    margin-top: -65px;
+}
+
+.menu .me{
+    display: inline-block;
+    margin-right: 20px;
+    width: 115px;
+    text-align: center;
+    padding: 10px;
+    
+}
+
+.me .icon{
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    padding: 10px;
+    transition: 1s;
+    border-radius: 8px;
+}
+
+.menu .me :hover{
+    background-color: #deb64b;
+}
+
+/* <!-- Form --> */
+
+.container{
+    width: 800px;
+    height: 500px;
+    background: #FFF;
+    position: relative;
+    left: 230px;
+    top: 140px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px 10px rgba(0, 0, 0, .19);
+}
+
+.h1-1{
+    text-align: center;
+    font-size: 40px;
+    padding: 5px;
+    color: #deb64b;
+}
+
+.form-1{
+    height: 400px;
+    width: 370px;
+    background: grey;
+    position: relative;
+    left: 30px;
+    top: 10px;
+    border-radius: 5%;
+}
+
+.inp-1{
+    position: relative;
+    display: inline-block;
+    left: 10px;
+    height: 30px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.inp-2{
+    position: relative;
+    display: inline-block;
+    left: 24px;
+    height: 30px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.inp-3{
+    position: relative;
+    display: inline-block;
+    left: 72px;
+    width: 200px;
+    height: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.nam{
+    position: relative;
+    left: 20px;
+    top: 50px;
+    padding-bottom: 40px;
+}
+
+.name-1{
+    position: relative;
+    color: #FFF;
+    font-size: 20px;
+}
+
+.name-2{
+    position: relative;
+    color: #FFF;
+    font-size: 20px;
+}
+
+.name-3{
+    position: relative;
+    left: 22px;
+    color: #FFF;
+    font-size: 20px;
+}
+
+.btn-1{
+    position: relative;
+    top: 50px;
+    left: 135px;
+    padding: 8px 30px 8px 30px;
+    background-color: #deb64b;
+    border: transparent;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600; 
+    color: #FFF;
+    transition: 0.25s;
+}
+
+.btn-1:active{
+    background-color: #FFF;
+    color: #deb64b;
+}

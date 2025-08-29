@@ -1,0 +1,223 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+                                /* header */
+
+.logo{
+    height: 92px;
+    background-color: rgb(1, 5, 26);
+}
+
+body{
+    background-color: #999999;
+}
+
+.lo{
+    height: 75px;
+    margin-left: 50px;
+    margin-top: 12px;
+    
+}
+
+.menu-1{
+    margin-left: 500px;
+    margin-top: -65px;
+}
+
+.menu .me{
+    display: inline-block;
+    margin-right: 20px;
+    width: 115px;
+    text-align: center;
+    padding: 10px;
+    
+}
+
+.me .icon{
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    padding: 10px;
+    transition: 1s;
+    border-radius: 8px;
+}
+
+.menu .me :hover{
+    background-color: #deb64b;
+}
+
+                                    /* main */
+
+.main{
+    width: 600px;
+    display: inline-block;
+}
+
+.Our-Story{
+    width: 500px;
+}
+
+.Our-Story .O-S{
+    text-align: center;
+    font-weight: 600;
+    margin-top: 100px;
+    margin-left: 60px;      
+}
+
+.Our-Story .p-1{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.Our-Story .p-2{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.Our-Story .p-3{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+
+.img-1{
+    height: 800px;
+    width: 635px;
+    margin-top: -100px;
+    position: absolute;
+    right: 0px;
+    top: 250px;
+}
+
+.sec-2{
+    width: cover;
+    height: 800px;
+    margin-top: 25px;
+}
+    
+.main-2{
+    width: 600px;
+    display: inline-block;
+    position: absolute;
+    right: 0px;
+}
+
+.Our-Story-2{
+    width: 500px;
+}
+
+.Our-Story-2 .O-S-2{
+    text-align: center;
+    font-weight: 600;
+    margin-top: 70px;
+    margin-left: 60px;      
+}
+
+.Our-Story-2 .p-1-1{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.Our-Story-2 .p-2-2{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.Our-Story-2 .p-3-3{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+
+.img-2{
+    height: 800px;
+    width: 630px;
+    margin-top: -25px;
+    position: absolute;
+    left: 0px;
+    top: 500px;
+}                                
+
+.main-3{
+    width: 600px;
+    display: inline-block;
+}
+
+.Our-Story-3{
+    width: 500px;
+}
+
+.Our-Story-3 .O-S-3{
+    text-align: center;
+    font-weight: 600;
+    margin-top: 70px;
+    margin-left: 60px;      
+}
+
+.Our-Story-3 .p-1-1-1{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.Our-Story-3 .p-2-2-2{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.Our-Story-3 .p-3-3-3{
+    text-align: center;
+    margin-left: 60px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+
+.img-3{
+    height: 800px;
+    width: 635px;
+    margin-top: -25px;
+    position: absolute;
+    right: 0px;
+    top: 900px;
+}
+
+                                         /* FOOTER */
+
+.footer{
+    width: cover;
+    height: 150px;
+    background-color: grey;
+    margin-top: 200px;
+}
+
+.footer h3{
+    color: rgb(1, 5, 26);
+    text-align: center;
+    padding: 20px;
+}
+
+.footer p{
+    color: white;
+    text-align: center;
+    padding: 0 40px;
+}
